@@ -207,6 +207,8 @@ button:focus-visible {
 .main-nav.is-open { visibility: visible; opacity: 1; transform: none; }
 .main-nav ul { display: flex; flex-direction: column; }
 .main-nav a { display: block; padding: 13px 4px; font-weight: 600; }
+.main-nav .nav-phone a { display: flex; align-items: center; gap: 10px; margin-top: 6px; padding-top: 16px; border-top: 1px solid var(--navy-tint-12); }
+.main-nav .nav-phone svg { width: 18px; height: 18px; flex-shrink: 0; }
 
 .header-actions { display: flex; align-items: center; gap: 8px; }
 .header-phone { display: none; }
@@ -690,6 +692,7 @@ button:focus-visible {
   }
   .is-scrolled .main-nav { border-color: var(--navy-tint-12); background: #fff; }
   .main-nav ul { flex-direction: row; }
+  .main-nav .nav-phone { display: none; }
   .main-nav a { padding: 8px 11px; font-size: 14px; white-space: nowrap; border-radius: 999px; }
   .main-nav a:hover { background: rgba(169, 196, 248, 0.22); }
   .header-phone {
