@@ -185,9 +185,12 @@ button:focus-visible {
 .site-header.is-scrolled .header-inner { height: 72px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; font-weight: 800; font-size: 18px; letter-spacing: -0.03em; }
 .logo-mark { width: 56px; height: 32px; flex-shrink: 0; }
+.logo-text { display: flex; flex-direction: column; line-height: 1.15; }
+/* Tagline never widens the logo: width 0 + min-width 100% locks it to the name's width */
+.logo-tagline { width: 0; min-width: 100%; margin-top: 3px; font-size: 0.483em; font-style: italic; font-weight: 500; letter-spacing: 0; opacity: 0.85; white-space: nowrap; text-align: left; }
 /* Narrow phones show the C2C mark only; the name stays readable to screen readers */
 @media (max-width: 479px) {
-  .logo-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .logo .logo-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 .main-nav {
