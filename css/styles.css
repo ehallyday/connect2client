@@ -245,13 +245,13 @@ button:focus-visible {
 }
 
 /* ---------- Hero ---------- */
-.hero { padding: 8px 8px 0; }
+.hero { padding: 0; }
 .hero-frame {
   position: relative;
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  border-radius: var(--radius-lg);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
   background: var(--navy);
   color: var(--on-navy);
 }
@@ -590,6 +590,10 @@ button:focus-visible {
 .footer-brand { max-width: 360px; }
 .footer-contact { overflow-wrap: anywhere; }
 .footer-contact p { margin-bottom: 8px; }
+.footer-heading { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #fff; margin-bottom: 12px !important; }
+.footer-line { display: flex; align-items: flex-start; gap: 10px; }
+.footer-icon { flex: none; width: 20px; height: 20px; margin-top: 3px; color: #fff; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .footer-contact a:hover { text-decoration: underline; }
 .footer-social { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-top: 8px; border: 1px solid rgba(169, 196, 248, 0.45); border-radius: 50%; color: #fff; transition: background 0.2s ease, color 0.2s ease; }
 .footer-social:hover { background: #fff; color: var(--navy); }
